@@ -1,0 +1,20 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background-color: #C93638;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+:root {
+  --cream: #F6FFEA;
+  --yellow: #FFDE96;
+  --orange: #FA855A;
+  --red: #C93638;
+  --blue: #62C4DA;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #C93638; }
+::-webkit-scrollbar-thumb { background: #FA855A; border-radius: 3px; }
